@@ -1,0 +1,165 @@
+[
+  {
+    "listId": 3162295955,
+    "title": "Vélo électrique",
+    "url": "https://www.leboncoin.fr/ad/velos/3162295955",
+    "status": "active",
+    "categoryId": "27",
+    "categoryName": "Vélos",
+    "adType": "offer",
+    "price": 350,
+    "priceCents": 35000,
+    "originalPrice": null,
+    "buyerFee": 0,
+    "description": "Cause déménagement vends vélo électrique marque Gitane xs, batterie à remplacer. Idéal pour petits trajets urbains.",
+    "firstPublicationDate": "2026-03-15 10:22:41",
+    "lastIndexDate": "2026-03-28 08:14:55",
+    "images": [
+      {
+        "thumbnailUrl": "https://img.leboncoin.fr/api/v1/lbcpb1/images/ab/12/cd/rule=ad-thumb",
+        "smallUrl": "https://img.leboncoin.fr/api/v1/lbcpb1/images/ab/12/cd/rule=ad-small",
+        "imageUrl": "https://img.leboncoin.fr/api/v1/lbcpb1/images/ab/12/cd/rule=ad-image",
+        "largeUrl": "https://img.leboncoin.fr/api/v1/lbcpb1/images/ab/12/cd/rule=ad-large"
+      }
+    ],
+    "imageCount": 3,
+    "condition": "Bon état",
+    "attributes": {
+      "bike_type": "Vélo de ville/Hybride",
+      "bike_practice": "Ville"
+    },
+    "location": {
+      "city": "Orléans",
+      "zipcode": "45000",
+      "department": "Loiret",
+      "region": "Centre-Val de Loire",
+      "latitude": 47.90183,
+      "longitude": 1.90307,
+      "country": "FR"
+    },
+    "seller": {
+      "storeId": "72901445",
+      "userId": "b2e4a1f8-0000-0000-0000-000000000001",
+      "name": "Marie45",
+      "type": "private",
+      "ratingScore": null,
+      "ratingCount": null,
+      "profilePictureUrl": null
+    },
+    "shippable": false,
+    "shippingTypes": [],
+    "isBoosted": false,
+    "hasOptions": false,
+    "hasPhone": false,
+    "scrapedAt": "2026-03-28T14:05:33.000Z"
+  },
+  {
+    "listId": 3178440012,
+    "title": "iPhone 16 128Go - Comme neuf",
+    "url": "https://www.leboncoin.fr/ad/telephones_objets_connectes/3178440012",
+    "status": "active",
+    "categoryId": "15",
+    "categoryName": "Téléphones & Objets connectés",
+    "adType": "offer",
+    "price": 720,
+    "priceCents": 72000,
+    "originalPrice": null,
+    "buyerFee": 0,
+    "description": "Vends iPhone 16 128Go couleur noir, acheté en janvier 2026, très bon état, avec boîte et chargeur.",
+    "firstPublicationDate": "2026-03-20 14:10:05",
+    "lastIndexDate": "2026-03-29 09:00:00",
+    "images": [
+      {
+        "thumbnailUrl": "https://img.leboncoin.fr/api/v1/lbcpb1/images/ef/34/gh/rule=ad-thumb",
+        "smallUrl": "https://img.leboncoin.fr/api/v1/lbcpb1/images/ef/34/gh/rule=ad-small",
+        "imageUrl": "https://img.leboncoin.fr/api/v1/lbcpb1/images/ef/34/gh/rule=ad-image",
+        "largeUrl": "https://img.leboncoin.fr/api/v1/lbcpb1/images/ef/34/gh/rule=ad-large"
+      }
+    ],
+    "imageCount": 5,
+    "condition": "Très bon état",
+    "attributes": {
+      "mobile_phone_brand": "Apple",
+      "mobile_phone_model": "iPhone 16",
+      "mobile_phone_storage": "128 Go"
+    },
+    "location": {
+      "city": "Lyon",
+      "zipcode": "69003",
+      "department": "Rhône",
+      "region": "Auvergne-Rhône-Alpes",
+      "latitude": 45.74846,
+      "longitude": 4.84671,
+      "country": "FR"
+    },
+    "seller": {
+      "storeId": "84512309",
+      "userId": "c3f5b2e9-0000-0000-0000-000000000002",
+      "name": "ThomasLyon69",
+      "type": "private",
+      "ratingScore": 4.8,
+      "ratingCount": 12,
+      "profilePictureUrl": null
+    },
+    "shippable": true,
+    "shippingTypes": ["mondial_relay", "colissimo"],
+    "isBoosted": false,
+    "hasOptions": false,
+    "hasPhone": true,
+    "scrapedAt": "2026-03-29T10:12:47.000Z"
+  },
+  {
+    "listId": 3190823741,
+    "title": "Canapé d'angle convertible",
+    "url": "https://www.leboncoin.fr/ad/canapes_sofas_meridiens/3190823741",
+    "status": "active",
+    "categoryId": "44",
+    "categoryName": "Canapés & Sofas",
+    "adType": "offer",
+    "price": 250,
+    "priceCents": 25000,
+    "originalPrice": 600,
+    "buyerFee": 0,
+    "description": "Canapé d'angle convertible en tissu gris, 3 ans d'usage, bon état général. Dimensions: 260x180cm. À récupérer sur place.",
+    "firstPublicationDate": "2026-03-25 08:45:00",
+    "lastIndexDate": "2026-03-29 11:30:00",
+    "images": [
+      {
+        "thumbnailUrl": "https://img.leboncoin.fr/api/v1/lbcpb1/images/ij/56/kl/rule=ad-thumb",
+        "smallUrl": "https://img.leboncoin.fr/api/v1/lbcpb1/images/ij/56/kl/rule=ad-small",
+        "imageUrl": "https://img.leboncoin.fr/api/v1/lbcpb1/images/ij/56/kl/rule=ad-image",
+        "largeUrl": "https://img.leboncoin.fr/api/v1/lbcpb1/images/ij/56/kl/rule=ad-large"
+      }
+    ],
+    "imageCount": 4,
+    "condition": "Bon état",
+    "attributes": {
+      "furniture_color": "Gris",
+      "furniture_material": "Tissu"
+    },
+    "location": {
+      "city": "Bordeaux",
+      "zipcode": "33000",
+      "department": "Gironde",
+      "region": "Nouvelle-Aquitaine",
+      "latitude": 44.83565,
+      "longitude": -0.57918,
+      "country": "FR"
+    },
+    "seller": {
+      "storeId": "61234789",
+      "userId": "d4g6c3f0-0000-0000-0000-000000000003",
+      "name": "Sophie_Bordeaux",
+      "type": "private",
+      "ratingScore": 5.0,
+      "ratingCount": 3,
+      "profilePictureUrl": "https://img.leboncoin.fr/api/v1/profiles/avatar/sophie_bordeaux.jpg"
+    },
+    "shippable": false,
+    "shippingTypes": [],
+    "isBoosted": true,
+    "hasOptions": false,
+    "hasPhone": true,
+    "scrapedAt": "2026-03-29T12:00:00.000Z"
+  }
+]
